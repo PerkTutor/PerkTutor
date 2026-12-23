@@ -246,11 +246,7 @@ void qSlicerTrackedSequenceMessagesWidget
   d->MessagesTableWidget->setRowCount( 0 );
   d->MessagesTableWidget->setColumnCount( 2 );
   d->MessagesTableWidget->setHorizontalHeaderLabels( MessagesTableHeaders ); 
-#ifdef Slicer_HAVE_QT5
   d->MessagesTableWidget->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
-#else
-  d->MessagesTableWidget->horizontalHeader()->setResizeMode(QHeaderView::Stretch);
-#endif
 
   if ( this->TrackedSequenceBrowserNode == NULL )
   {

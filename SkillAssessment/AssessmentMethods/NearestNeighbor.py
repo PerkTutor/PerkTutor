@@ -52,7 +52,7 @@ class NearestNeighborParametersWidget( qt.QFrame ):
 
     
     # connections
-    self.neighborWeightComboBox.connect( 'currentIndexChanged(QString)', self.onNeighborWeightChanged )
+    self.neighborWeightComboBox.connect( 'currentTextChanged(QString)', self.onNeighborWeightChanged )
     self.numberOfNeighborsSpinBox.connect( 'valueChanged(int)', self.onNumberOfNeighborsChanged )
     
     

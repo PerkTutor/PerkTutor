@@ -65,9 +65,9 @@ class BenchmarkParametersWidget( qt.QFrame ):
 
     
     # connections
-    self.benchmarkCriterionComboBox.connect( 'currentIndexChanged(QString)', self.onBenchmarkCriterionChanged )
+    self.benchmarkCriterionComboBox.connect( 'currentTextChanged(QString)', self.onBenchmarkCriterionChanged )
     self.numericalLevelSpinBox.connect( 'valueChanged(double)', self.onNumericalLevelChanged )
-    self.comparisonMethodComboBox.connect( 'currentIndexChanged(QString)', self.onComparisonMethodChanged )
+    self.comparisonMethodComboBox.connect( 'currentTextChanged(QString)', self.onComparisonMethodChanged )
     
     
   def setParameterNode( self, parameterNode ):

@@ -34,10 +34,6 @@
 
 //-----------------------------------------------------------------------------
 #include "vtkSlicerConfigure.h" // For Slicer_HAVE_QT5
-#ifndef Slicer_HAVE_QT5
-#include <QtPlugin>
-Q_EXPORT_PLUGIN2(qSlicerTransformRecorderModule, qSlicerTransformRecorderModule);
-#endif
 
 //-----------------------------------------------------------------------------
 /// \ingroup Slicer_QtModules_TransformRecorder

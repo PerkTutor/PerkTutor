@@ -98,9 +98,9 @@ class FuzzyParametersWidget( qt.QFrame ):
     self.parametersLayout.addRow( "Skill classes  ", self.skillClassesSpinBox )
     
     # connections
-    self.defuzzifierComboBox.connect( 'currentIndexChanged(QString)', self.onDefuzzifierChanged )
-    self.shrinkComboBox.connect( 'currentIndexChanged(QString)', self.onShrinkChanged )
-    self.metricMembershipComboBox.connect( 'currentIndexChanged(QString)', self.onMetricMembershipChanged )
+    self.defuzzifierComboBox.connect( 'currentTextChanged(QString)', self.onDefuzzifierChanged )
+    self.shrinkComboBox.connect( 'currentTextChanged(QString)', self.onShrinkChanged )
+    self.metricMembershipComboBox.connect( 'currentTextChanged(QString)', self.onMetricMembershipChanged )
     self.skillClassesSpinBox.connect( 'valueChanged(int)', self.onSkillClassesChanged )
     
     
