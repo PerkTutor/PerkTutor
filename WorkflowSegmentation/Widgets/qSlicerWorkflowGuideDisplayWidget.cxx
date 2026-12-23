@@ -174,11 +174,7 @@ void qSlicerWorkflowGuideDisplayWidget
   d->WorkflowDisplayTable->setRowCount( orderedTaskStrings.size() );
   d->WorkflowDisplayTable->setColumnCount( 1 );
   d->WorkflowDisplayTable->setHorizontalHeaderLabels( WorkflowDisplayTableHeaders );
-#ifdef Slicer_HAVE_QT5
   d->WorkflowDisplayTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
-#else
-  d->WorkflowDisplayTable->horizontalHeader()->setResizeMode(QHeaderView::Stretch);
-#endif
   
   // Add the computed values to the table
   for ( int i = 0; i < orderedTaskStrings.size(); i++ )

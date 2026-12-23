@@ -175,7 +175,7 @@ void qSlicerTrackedSequenceBrowserWidget
 
   // Use the generic Slicer dialog
   qSlicerIO::IOProperties fileParameters;
-  fileParameters[ "nodeID" ] = this->TrackedSequenceBrowserNode->GetID();
+  fileParameters[ "nodeID" ] = QString( this->TrackedSequenceBrowserNode->GetID() );
   
   qSlicerIOManager* ioManager = qSlicerApplication::application()->ioManager();
   ioManager->openDialog( QString( "Tracked Sequence Browser" ), qSlicerFileDialog::Write, fileParameters );

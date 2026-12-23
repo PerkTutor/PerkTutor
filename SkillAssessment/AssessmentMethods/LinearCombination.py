@@ -56,8 +56,8 @@ class LinearCombinationParametersWidget( qt.QFrame ):
 
     
     # connections
-    self.scalingMethodComboBox.connect( 'currentIndexChanged(QString)', self.onScalingMethodChanged )
-    self.aggregationMethodComboBox.connect( 'currentIndexChanged(QString)', self.onAggregationMethodChanged )
+    self.scalingMethodComboBox.connect( 'currentTextChanged(QString)', self.onScalingMethodChanged )
+    self.aggregationMethodComboBox.connect( 'currentTextChanged(QString)', self.onAggregationMethodChanged )
     
     
   def setParameterNode( self, parameterNode ):

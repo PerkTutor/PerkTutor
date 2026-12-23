@@ -210,11 +210,7 @@ void qSlicerWorkflowToolSummaryWidget
   d->WorkflowToolsTable->setRowCount( toolStatusStrings.size() );
   d->WorkflowToolsTable->setColumnCount( 1 );
   d->WorkflowToolsTable->setHorizontalHeaderLabels( WorkflowToolsTableHeaders );
-#ifdef Slicer_HAVE_QT5
   d->WorkflowToolsTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
-#else
-  d->WorkflowToolsTable->horizontalHeader()->setResizeMode(QHeaderView::Stretch);
-#endif
   
   // Add the computed values to the table
   for ( int i = 0; i < toolStatusStrings.size(); i++ )
